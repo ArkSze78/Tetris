@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Tetris.Application/Tetris.Application.csproj" />
+  <Project Path="Tetris.Domain/Tetris.Domain.csproj" />
+  <Project Path="Tetris.Infrastructure/Tetris.Infrastructure.csproj" />
+  <Project Path="Tetris.Presentation/Tetris.Presentation.csproj" />
+</Solution>
